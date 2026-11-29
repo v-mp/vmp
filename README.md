@@ -17,6 +17,10 @@ To play VMP, simply download the launcher binaries from the [website](https://vm
 
 To develop VMP, please follow the documentation in [docs/](https://github.com/v-mp/vmp/tree/master/docs) in the repository.
 
+## Maintainer
+
+VMP is maintained by **Hamidreza Anbaraki** ([@HamidRez4](https://github.com/HamidRez4)).
+
 ## License
 
 VMP is licensed under a dual license, details of which are in the [code/LICENSE](https://github.com/v-mp/vmp/blob/master/code/LICENSE) file in the repository.
